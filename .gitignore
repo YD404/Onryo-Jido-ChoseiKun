@@ -1,0 +1,42 @@
+# ビルド生成物・配布物
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+publish/
+out/
+*.pdb
+*.nupkg
+*.snupkg
+*.swp
+*.tmp
+*.bak
+
+# Visual Studio / IDE設定
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.DotSettings.user
+
+# 実行時に生成されうる設定・ログ・秘密情報
+config.json
+recovery.json
+*.log
+*.dmp
+.env
+.env.*
+
+# OSが自動生成するファイル
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
